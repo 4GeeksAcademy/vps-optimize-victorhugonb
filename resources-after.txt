@@ -1,0 +1,153 @@
+@victorhugonb ➜ /workspaces/vps-optimize-victorhugonb (main) $ ssh root@192.34.58.206
+The authenticity of host '192.34.58.206 (192.34.58.206)' can't be established.
+ED25519 key fingerprint is SHA256:ol/IN1Em9kZagEHu5nV0z953CHKvPJXCOarzd5TL1pc.
+This key is not known by any other names.
+Are you sure you want to continue connecting (yes/no/[fingerprint])? y
+Please type 'yes', 'no' or the fingerprint: yes
+Warning: Permanently added '192.34.58.206' (ED25519) to the list of known hosts.
+root@192.34.58.206's password: 
+
+@victorhugonb ➜ /workspaces/vps-optimize-victorhugonb (main) $ ssh root@192.34.58.206
+root@192.34.58.206's password: 
+Welcome to Ubuntu 22.04.5 LTS (GNU/Linux 5.15.0-204-generic x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/pro
+
+ System information as of Thu Nov 26 23:25:35 UTC 2026
+
+  System load:  0.0               Processes:             91
+  Usage of /:   8.8% of 24.05GB   Users logged in:       0
+  Memory usage: 21%               IPv4 address for eth0: 192.34.58.206
+  Swap usage:   0%                IPv4 address for eth0: 10.10.0.95
+
+Expanded Security Maintenance for Applications is not enabled.
+
+0 updates can be applied immediately.
+
+Enable ESM Apps to receive additional future security updates.
+See https://ubuntu.com/esm or run: sudo pro status
+
+
+
+The programs included with the Ubuntu system are free software;
+the exact distribution terms for each program are described in the
+individual files in /usr/share/doc/*/copyright.
+
+Ubuntu comes with ABSOLUTELY NO WARRANTY, to the extent permitted by
+applicable law.
+
+root@bc-vps-688:~# whoami
+root
+root@bc-vps-688:~# cat /etc/os-release
+PRETTY_NAME="Ubuntu 22.04.5 LTS"
+NAME="Ubuntu"
+VERSION_ID="22.04"
+VERSION="22.04.5 LTS (Jammy Jellyfish)"
+VERSION_CODENAME=jammy
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=jammy
+root@bc-vps-688:~# free -h
+               total        used        free      shared  buff/cache   available
+Mem:           957Mi       172Mi       175Mi       4.0Mi       609Mi       630Mi
+Swap:             0B          0B          0B
+root@bc-vps-688:~# df -h
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs            96M 1020K   95M   2% /run
+/dev/vda1        25G  2.2G   22G   9% /
+tmpfs           479M     0  479M   0% /dev/shm
+tmpfs           5.0M     0  5.0M   0% /run/lock
+/dev/vda15      105M  6.1M   99M   6% /boot/efi
+tmpfs            96M  4.0K   96M   1% /run/user/0
+root@bc-vps-688:~# systemctl list-units --type=service --state=running
+  UNIT                        LOAD   ACTIVE SUB     DESCRIPTION                                   
+  cron.service                loaded active running Regular background program processing daemon
+  dbus.service                loaded active running D-Bus System Message Bus
+  droplet-agent.service       loaded active running The DigitalOcean Droplet Agent
+  getty@tty1.service          loaded active running Getty on tty1
+  multipathd.service          loaded active running Device-Mapper Multipath Device Controller
+  networkd-dispatcher.service loaded active running Dispatcher daemon for systemd-networkd
+  packagekit.service          loaded active running PackageKit Daemon
+  polkit.service              loaded active running Authorization Manager
+  rsyslog.service             loaded active running System Logging Service
+  serial-getty@ttyS0.service  loaded active running Serial Getty on ttyS0
+  snapd.service               loaded active running Snap Daemon
+  ssh.service                 loaded active running OpenBSD Secure Shell server
+  systemd-journald.service    loaded active running Journal Service
+  systemd-logind.service      loaded active running User Login Management
+  systemd-networkd.service    loaded active running Network Configuration
+  systemd-resolved.service    loaded active running Network Name Resolution
+  systemd-timesyncd.service   loaded active running Network Time Synchronization
+  systemd-udevd.service       loaded active running Rule-based Manager for Device Events and Files
+  unattended-upgrades.service loaded active running Unattended Upgrades Shutdown
+  user@0.service              loaded active running User Manager for UID 0
+lines 1-21
+@victorhugonb ➜ /workspaces/vps-optimize-victorhugonb (main) $ ssh root@192.34.58.206
+root@192.34.58.206's password: 
+Welcome to Ubuntu 22.04.5 LTS (GNU/Linux 5.15.0-204-generic x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/pro
+
+ System information as of Thu Nov 26 23:47:00 UTC 2026
+
+  System load:  0.0               Processes:             95
+  Usage of /:   8.8% of 24.05GB   Users logged in:       1
+  Memory usage: 21%               IPv4 address for eth0: 192.34.58.206
+  Swap usage:   0%                IPv4 address for eth0: 10.10.0.95
+
+Expanded Security Maintenance for Applications is not enabled.
+
+0 updates can be applied immediately.
+
+Enable ESM Apps to receive additional future security updates.
+See https://ubuntu.com/esm or run: sudo pro status
+
+New release '24.04.5 LTS' available.
+Run 'do-release-upgrade' to upgrade to it.
+
+
+Last login: Thu Nov 26 23:25:36 2026 from 135.237.130.224
+root@bc-vps-688:~# ystemctl disable --now multipatdh.service
+Command 'ystemctl' not found, did you mean:
+  command 'systemctl' from deb systemd (249.11-0ubuntu3.21)
+  command 'systemctl' from deb systemctl (1.4.4181-1.1)
+Try: apt install <deb name>
+root@bc-vps-688:~# exit
+logout
+Connection to 192.34.58.206 closed.
+@victorhugonb ➜ /workspaces/vps-optimize-victorhugonb (main) $ ssh root@192.34.58.206
+root@192.34.58.206's password: 
+Welcome to Ubuntu 22.04.5 LTS (GNU/Linux 5.15.0-204-generic x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/pro
+
+ System information as of Thu Nov 26 23:52:08 UTC 2026
+
+  System load:  0.08              Processes:             95
+  Usage of /:   8.8% of 24.05GB   Users logged in:       1
+  Memory usage: 21%               IPv4 address for eth0: 192.34.58.206
+  Swap usage:   0%                IPv4 address for eth0: 10.10.0.95
+
+Expanded Security Maintenance for Applications is not enabled.
+
+0 updates can be applied immediately.
+
+Enable ESM Apps to receive additional future security updates.
+See https://ubuntu.com/esm or run: sudo pro status
+
+New release '24.04.5 LTS' available.
+Run 'do-release-upgrade' to upgrade to it.
+
+
+Last login: Thu Nov 26 23:47:01 2026 from 135.237.130.224
+root@bc-vps-688:~# 
